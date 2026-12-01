@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Swarnaa's Studio | Original Art Prints</title>
+		<meta name="author" content="Swarnaa Rajput">
+		<meta name="description" content="Art prints by Swarnaa Rajput, made from graphite, ink, watercolor, acrylic and oil mediums. Shop prints, enter the monthly giveaway, or ask about a commission.">
+
+		<!-- STYLESHEETS & FONTS -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+
+		<!-- SCRIPT FILE -->
+		<script src="script.js" async></script>
+	</head>
+	<body id="top">
+		<a href="#main" id="skip">Skip to main content</a>
+
+		<!-- HEADER -->
+		<header>
+			<h1 id="logo">Swarnaa's<br>Studio</h1>
+			<nav aria-label="Main Navigation">
+				<ul>
+					<li><a href="#prints">Featured Prints</a></li>
+					<li><a href="#about">Behind the Prints</a></li>
+					<li><a href="#giveaway">Giveaway</a></li>
+					<li><a href="#commissions">Commissions</a></li>
+				</ul>
+			</nav>
+			<div id="header-info">
+				<a href="#commissions">Send an inquiry</a>
+				<!-- bulb and social icons from Tabler Icons (tabler.io/icons) -->
+				<button type="button" id="mode-toggle" aria-label="Switch to dark mode">
+					<img src="images/bulb.svg" alt="" id="bulb-on">
+					<img src="images/bulb-off.svg" alt="" id="bulb-off">
+				</button>
+			</div>
+		</header>
+
+		<main id="main">
+			<!-- HERO -->
+			<!-- all artwork and photos on this site are my own (Swarnaa Rajput) -->
+			<div id="hero">
+				<img src="images/hero.jpg" alt="Swarnaa sitting on the edge of Horseshoe Bend, sketching the canyon in a small sketchbook" width="2400" height="1094">
+			</div>
+
+			<!-- FEATURED PRINTS - only one print shows at a time, js swaps them -->
+			<section id="prints">
+				<h2>Featured Prints</h2>
+				<p>Every print is 8 &times; 10 inches, printed on archival matte paper and shipped flat in a protective sleeve. Choose a print below to see it up close.</p>
+
+				<div id="print-buttons">
+					<button type="button" id="btn-flamingo" class="active">Pink in the Palms</button>
+					<button type="button" id="btn-clementine">Clementine</button>
+					<button type="button" id="btn-waterfall">Moonfall</button>
+					<button type="button" id="btn-glass">Still Water</button>
+					<button type="button" id="btn-tomatoes">Summer Slices</button>
+				</div>
+
+				<article id="flamingo" class="product">
+					<div class="wall">
+						<img src="images/flamingo.jpg" alt="Acrylic painting of a pink flamingo surrounded by green monstera leaves on a yellow background" width="1000" height="1250">
+					</div>
+					<div>
+						<h3>Pink in the Palms</h3>
+						<p>A flamingo peeking out from behind monstera leaves, painted in thick, bright layers of acrylic. I wanted the pinks and greens to feel loud and happy.</p>
+						<dl>
+							<dt>Medium</dt>
+							<dd>Acrylic on canvas</dd>
+							<dt>Created</dt>
+							<dd>September 2021</dd>
+							<dt>Print size</dt>
+							<dd>8 &times; 10 in</dd>
+							<dt>Price</dt>
+							<dd>$45</dd>
+						</dl>
+					</div>
+				</article>
+
+				<article id="clementine" class="product hidden">
+					<div class="wall">
+						<img src="images/clementine.jpg" alt="Watercolor painting of a half-peeled clementine in bright orange" width="1000" height="1250">
+					</div>
+					<div>
+						<h3>Clementine</h3>
+						<p>A half-peeled clementine painted wet-on-wet so the orange could bleed into the paper. It started as a quick study of my afternoon snack and became one of my favorite pieces.</p>
+						<dl>
+							<dt>Medium</dt>
+							<dd>Watercolor</dd>
+							<dt>Created</dt>
+							<dd>May 2022</dd>
+							<dt>Print size</dt>
+							<dd>8 &times; 10 in</dd>
+							<dt>Price</dt>
+							<dd>$35</dd>
+						</dl>
+					</div>
+				</article>
+
+				<article id="waterfall" class="product hidden">
+					<div class="wall">
+						<img src="images/waterfall.jpg" alt="Ink drawing of a waterfall in blue watercolor pouring from a stippled moon between pine trees" width="1000" height="1250">
+					</div>
+					<div>
+						<h3>Moonfall</h3>
+						<p>A waterfall pouring out of a stippled moon, drawn dot by dot in black ink with a single wash of blue. The moon alone took hours of stippling.</p>
+						<dl>
+							<dt>Medium</dt>
+							<dd>Ink and watercolor</dd>
+							<dt>Created</dt>
+							<dd>August 2021</dd>
+							<dt>Print size</dt>
+							<dd>8 &times; 10 in</dd>
+							<dt>Price</dt>
+							<dd>$40</dd>
+						</dl>
+					</div>
+				</article>
+
+				<article id="glass" class="product hidden">
+					<div class="wall">
+						<img src="images/glass.jpg" alt="Graphite drawing of a glass of water casting a long shadow" width="1000" height="1250">
+					</div>
+					<div>
+						<h3>Still Water</h3>
+						<p>A simple glass of water and the shadow it throws. Drawing something clear with only graphite taught me how much light and shadow can say.</p>
+						<dl>
+							<dt>Medium</dt>
+							<dd>Graphite</dd>
+							<dt>Created</dt>
+							<dd>December 2021</dd>
+							<dt>Print size</dt>
+							<dd>8 &times; 10 in</dd>
+							<dt>Price</dt>
+							<dd>$30</dd>
+						</dl>
+					</div>
+				</article>
+
+				<article id="tomatoes" class="product hidden">
+					<div class="wall">
+						<img src="images/tomatoes.jpg" alt="Textured oil painting of red tomatoes sliced in half" width="1000" height="1250">
+					</div>
+					<div>
+						<h3>Summer Slices</h3>
+						<p>Fresh tomatoes sliced open, painted with heavy, textured strokes of oil. I love how the thick paint catches the light like the real thing.</p>
+						<dl>
+							<dt>Medium</dt>
+							<dd>Oil on canvas</dd>
+							<dt>Created</dt>
+							<dd>November 2021</dd>
+							<dt>Print size</dt>
+							<dd>8 &times; 10 in</dd>
+							<dt>Price</dt>
+							<dd>$45</dd>
+						</dl>
+					</div>
+				</article>
+			</section>
+
+			<!-- BEHIND THE PRINTS -->
+			<section id="about">
+				<h2>Behind the Prints</h2>
+				<img src="images/lilies.jpg" alt="Pink and white lilies in a glass vase on my desk, next to a cup of pens and pencils" width="800" height="934">
+				<div>
+					<p>Hi, I'm Swarnaa Rajput, the artist behind this print shop. I love playing with color and composition and seeing how a piece changes as I work on it, whether I'm working in graphite, ink, watercolor, acrylic or oil.</p>
+					<p>This shop is a place to share my artwork as prints you can hang above your desk, add to a gallery wall, or give to someone who'd love it.</p>
+				</div>
+			</section>
+
+			<!-- GIVEAWAY GAME -->
+			<section id="giveaway">
+				<h2>Giveaway</h2>
+				<p>Try your luck at winning a signed print of your choice. Pick a number from 1 to 10 and press play. If your number matches the one we draw, you win! If not, give it another try.</p>
+				<form id="game-form" action="#" novalidate>
+					<label for="guess">Your number (1&ndash;10) <span class="required">*</span></label>
+					<input type="number" name="guess" id="guess" min="1" max="10">
+					<p class="error hidden">Enter a whole number from 1 to 10</p>
+					<input type="submit" id="play" value="Play">
+				</form>
+				<div id="game-result" class="hidden">
+					<dl>
+						<dt>Your number</dt>
+						<dd id="user-number"></dd>
+						<dt>Our number</dt>
+						<dd id="random-number"></dd>
+					</dl>
+					<p id="game-msg"></p>
+				</div>
+			</section>
+
+			<section id="commissions">
+				<h2>Commissions</h2>
+				<p>Want a custom piece, or have a question about a print? Send me a message and I'll get back to you within two business days. Required fields are marked with an asterisk (<span class="required">*</span>).</p>
+				<!-- CONTACT FORM - novalidate so the js does the validation -->
+				<form id="contact-form" action="#" novalidate>
+					<h3>Send a Message</h3>
+					<label for="full-name">Full name (first and last) <span class="required">*</span></label>
+					<input type="text" name="full-name" id="full-name" autocomplete="name">
+					<p class="error hidden">Enter your first and last name using letters only</p>
+
+					<fieldset>
+						<legend>How should I contact you? <span class="required">*</span></legend>
+						<label for="by-email">
+							<input type="radio" name="contact-method" id="by-email" value="email" checked>
+							Email
+						</label>
+						<label for="by-phone">
+							<input type="radio" name="contact-method" id="by-phone" value="phone">
+							Phone
+						</label>
+					</fieldset>
+					<p class="error hidden">Choose how you would like to be contacted</p>
+
+					<label for="email">Email address <span class="guide">(required if contacting by email)</span></label>
+					<input type="email" name="email" id="email" autocomplete="email">
+					<p class="error hidden">Enter a valid email address, like name@site.com</p>
+
+					<label for="phone">Phone number <span class="guide">(required if contacting by phone)</span></label>
+					<input type="tel" name="phone" id="phone" autocomplete="tel">
+					<p class="error hidden">Enter a 10-digit phone number, like 480-555-0123</p>
+
+					<label for="comments">Message <span class="required">*</span></label>
+					<textarea name="comments" id="comments" rows="6"></textarea>
+					<p class="error hidden">Tell me a little about your request or question</p>
+
+					<input type="submit" id="send" value="Send message">
+				</form>
+				<div id="form-confirm" class="hidden"></div>
+				<div id="studio-info">
+					<h3>Find Me Online</h3>
+					<ul id="social">
+						<li><a href="https://www.instagram.com/aureola.svg/" aria-label="Swarnaa's Studio on Instagram"><img src="images/instagram.svg" alt="" class="icon-dark"><img src="images/instagram-light.svg" alt="" class="icon-light">Instagram</a></li>
+						<li><a href="https://www.behance.net/swarnaarajput" aria-label="Swarnaa's Studio on Behance"><img src="images/behance.svg" alt="" class="icon-dark"><img src="images/behance-light.svg" alt="" class="icon-light">Behance</a></li>
+						<li><a href="https://www.linkedin.com/in/swarnaarajput" aria-label="Swarnaa's Studio on LinkedIn"><img src="images/linkedin.svg" alt="" class="icon-dark"><img src="images/linkedin-light.svg" alt="" class="icon-light">LinkedIn</a></li>
+					</ul>
+					<img src="images/logo.jpeg" alt="Swarnaa's Studio logo, a graphite lily sketch with the name written across it" id="logo-sketch" width="400" height="588">
+				</div>
+			</section>
+		</main>
+
+		<!-- FOOTER -->
+		<footer>
+			<p>All artwork and photos by Swarnaa Rajput</p>
+			<p id="copyright">Copyright &copy; <span>2026</span> Swarnaa's Studio</p>
+			<a href="#top" id="btt">Back to top</a>
+		</footer>
+	</body>
+</html>
